@@ -55,7 +55,7 @@ Click the **clock**, press **Enter** and type `Tomorrow 14:30 Coffee #personal ~
 
 ## 03 · Taskline
 
-<a href="https://github.com/Foxems/omarchy-taskline"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-taskline/main/preview.webp" alt="Taskline’s process list and quick system overview, shown with sample data"></a>
+<a href="https://github.com/Foxems/omarchy-taskline"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-taskline/main/assets/cpu.webp" alt="Taskline’s CPU page inside Switchboard, shown with sample data"></a>
 
 **A task manager on the bar.** Click the pulse icon for CPU, memory, disk and network activity. Right-click for the process list. Filter by window title, pause the list or end a stuck task.
 
@@ -65,9 +65,9 @@ Requires **Python 3**. The sampler stops when the panel closes.
 omarchy plugin install https://github.com/Foxems/omarchy-taskline.git --enable
 ```
 
-With Switchboard 0.5.0 or later, click **Tasks** beside **Plugins** or type `> tasks` to open Taskline.
+With Switchboard 0.6.0 and Taskline 0.2.0 or later, click **Tasks** beside **Plugins** or type `> tasks` to open Taskline inside the launcher. Return to the same search with **← Switchboard**.
 
-[Explore Taskline](https://github.com/Foxems/omarchy-taskline) · [Find a task](https://github.com/Foxems/omarchy-taskline#find-a-task) · [Reading the numbers](https://github.com/Foxems/omarchy-taskline#reading-the-numbers)
+[Explore Taskline](https://github.com/Foxems/omarchy-taskline) · [Find a task](https://github.com/Foxems/omarchy-taskline#find-a-task) · [Performance](https://github.com/Foxems/omarchy-taskline#performance) · [Reading the numbers](https://github.com/Foxems/omarchy-taskline#reading-the-numbers)
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
