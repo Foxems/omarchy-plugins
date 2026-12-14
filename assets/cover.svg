@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="780" viewBox="0 0 1200 390">
+<defs>
+ <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#211d1f" opacity=".27"/></pattern>
+ <g id="node" fill="#f6e8ca" stroke="#211d1f" stroke-width="7"><circle r="16"/><circle fill="#211d1f" r="4" stroke="none"/></g>
+ <path id="star" d="M-30 0H30M0-30V30M-21-21L21 21M-21 21L21-21" stroke-width="10"/>
+ <g id="fader">
+   <path d="M0 0V139" stroke="#211d1f" stroke-width="14" stroke-linecap="round"/>
+   <path d="M-19 0H-12M-19 23H-12M-19 46H-12M-19 69H-12M-19 92H-12M-19 115H-12M-19 138H-12" stroke="#211d1f" stroke-width="4"/>
+ </g>
+ <g id="cap">
+   <rect x="-24" y="-13" width="48" height="37" rx="9" fill="#211d1f"/>
+   <rect x="-22" y="-17" width="44" height="32" rx="7" stroke="#211d1f" stroke-width="6"/>
+   <path d="M-13 0H13" stroke="#f6e8ca" stroke-width="5"/>
+ </g>
+</defs>
+<rect width="1200" height="390" fill="#f6e8ca"/>
+<circle cx="232" cy="50" r="205" fill="#ee5234"/><circle cx="232" cy="50" r="205" fill="url(#dots)"/>
+<circle cx="1110" cy="73" r="260" fill="#317b74"/><circle cx="1110" cy="73" r="260" fill="url(#dots)"/>
+<g fill="none" stroke-width="24">
+<path d="M0 229H88L245 72H430M0 316H89L191 214H430M800 316H1200" stroke="#211d1f"/>
+<path d="M0 355H112L220 247H420M800 350H1200" stroke="#ee5234"/>
+<path d="M0 270H101L265 106H420M800 384H1200" stroke="#317b74"/>
+</g>
+<use href="#node" x="48" y="229"/><use href="#node" x="212" y="105"/><use href="#node" x="139" y="266"/><use href="#node" x="234" y="137"/>
+<path d="M385 -8H908L816 400H293Z" stroke="#ee5234" stroke-width="8" fill="#211d1f"/>
+<g text-anchor="middle" fill="#f6e8ca">
+<text x="620" y="94" fill="#ee7254" font-family="JetBrainsMono NF,monospace" font-size="18" font-weight="bold" letter-spacing="5">FOXEMS / 01–04</text>
+<text x="602" y="213" font-family="Adwaita Sans" font-size="97" font-weight="900" letter-spacing="-4">Omarchy</text>
+<text x="587" y="297" font-family="Adwaita Sans" font-size="47" font-weight="900" letter-spacing="14">PLUGINS</text>
+</g>
+<use href="#star" transform="translate(95 75) scale(.8)" stroke="#211d1f"/>
+<use href="#star" transform="translate(1126 45) scale(.7)" stroke="#f6e8ca"/>
+<g transform="translate(890 103) scale(.70) rotate(-8 185 128)">
+ <rect x="22" y="24" width="392" height="264" rx="33" fill="#211d1f"/>
+ <rect width="392" height="264" rx="30" fill="#f6e8ca" stroke="#211d1f" stroke-width="12"/>
+ <rect x="20" y="19" width="352" height="44" rx="12" fill="#211d1f"/>
+ <g fill="#ee5234"><circle cx="56" cy="41" r="10"/><circle cx="126" cy="41" r="10"/><circle cx="266" cy="41" r="10"/></g>
+ <g fill="#50afa0"><circle cx="196" cy="41" r="10"/><circle cx="336" cy="41" r="10"/></g>
+ <g transform="translate(56 93)">
+  <use href="#fader"/><use href="#fader" x="70"/><use href="#fader" x="140"/><use href="#fader" x="210"/><use href="#fader" x="280"/>
+  <use href="#cap" y="85" fill="#ee5234"/><use href="#cap" x="70" y="24" fill="#ee5234"/>
+  <use href="#cap" x="140" y="111" fill="#317b74"/><use href="#cap" x="210" y="53" fill="#ee5234"/><use href="#cap" x="280" y="14" fill="#317b74"/>
+ </g>
+</g>
+</svg>

@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard, Daybook and Taskline">
+  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard, Daybook, Taskline and Relay">
 </p>
 
 <p align="center">
-  <b>Three plugins for <a href="https://omarchy.org/">Omarchy</a>.</b><br>
-  Open a project from the dock, plan your week from the clock or check what’s using your CPU.<br>
+  <b>Four plugins for <a href="https://omarchy.org/">Omarchy</a>.</b><br>
+  Launch a project, plan your week, inspect running apps or tune your bar panels.<br>
   Install them separately or use them together.
 </p>
 
@@ -12,6 +12,7 @@
   <a href="#01--switchboard">Switchboard</a> &nbsp; / &nbsp;
   <a href="#02--daybook">Daybook</a> &nbsp; / &nbsp;
   <a href="#03--taskline">Taskline</a> &nbsp; / &nbsp;
+  <a href="#04--relay">Relay</a> &nbsp; / &nbsp;
   <a href="#updates-and-removal">Updates and removal</a>
 </p>
 
@@ -71,6 +72,24 @@ With Switchboard 0.6.0 and Taskline 0.2.0 or later, click **Tasks** beside **Plu
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
+## 04 · Relay
+
+<a href="https://github.com/Foxems/omarchy-relay"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-relay/main/preview.webp" alt="Relay music controls, remaining agent quotas and a live network graph"></a>
+
+**Five panels with one settings icon.** Check Bluetooth batteries, set a music sleep timer, see network traffic without revealing your IP, adjust a display or compare agent quotas.
+
+Start with the **built-in Omarchy bar**. Relay uses your existing layout and takes the bar slot. Factory, Tavily and Firecrawl readings need Python 3 and their respective API keys.
+
+```sh
+omarchy plugin install https://github.com/Foxems/omarchy-relay.git --enable
+```
+
+Click the **three sliders** to switch any panel back to its original version. Disabling Relay restores the built-in bar.
+
+[Explore Relay](https://github.com/Foxems/omarchy-relay) · [Settings](https://github.com/Foxems/omarchy-relay/blob/main/assets/relay.webp) · [Music](https://github.com/Foxems/omarchy-relay#bluetooth-and-music) · [Agent quotas](https://github.com/Foxems/omarchy-relay#agents)
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## Updates and removal
 
 This repository is a catalog. Each plugin lives in its own repository and runs inside the Omarchy shell with your user permissions. Review the source before installing or updating.
@@ -80,6 +99,7 @@ This repository is a catalog. Each plugin lives in its own repository and runs i
 | Switchboard | `omarchy plugin update foxems.switchboard` | `omarchy plugin disable foxems.switchboard` | `omarchy plugin remove foxems.switchboard` |
 | Daybook | `omarchy plugin update foxems.daybook` | `omarchy plugin disable foxems.daybook` | `omarchy plugin remove foxems.daybook` |
 | Taskline | `omarchy plugin update foxems.taskline` | `omarchy plugin disable foxems.taskline` | `omarchy plugin remove foxems.taskline` |
+| Relay | `omarchy plugin update foxems.relay` | `omarchy plugin disable foxems.relay` | `omarchy plugin remove foxems.relay` |
 
 Removing a plugin leaves your [Switchboard pins](https://github.com/Foxems/omarchy-switchboard#restore) and [Daybook entries and backups](https://github.com/Foxems/omarchy-daybook#data-and-restore) in place.
 
