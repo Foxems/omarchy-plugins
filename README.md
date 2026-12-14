@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard and Daybook">
+  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard, Daybook and Taskline">
 </p>
 
 <p align="center">
-  <b>Two shortcuts into your day on <a href="https://omarchy.org/">Omarchy</a>.</b><br>
-  Click Apps to pick up a project. Click the clock to plan what comes next.<br>
-  Install either plugin on its own or use both together.
+  <b>Three plugins for <a href="https://omarchy.org/">Omarchy</a>.</b><br>
+  Open a project from the dock, plan your week from the clock or check what’s using your CPU.<br>
+  Install them separately or use them together.
 </p>
 
 <p align="center">
   <a href="#01--switchboard">Switchboard</a> &nbsp; / &nbsp;
   <a href="#02--daybook">Daybook</a> &nbsp; / &nbsp;
+  <a href="#03--taskline">Taskline</a> &nbsp; / &nbsp;
   <a href="#updates-and-removal">Updates and removal</a>
 </p>
 
@@ -52,15 +53,33 @@ Click the **clock**, press **Enter** and type `Tomorrow 14:30 Coffee #personal ~
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
+## 03 · Taskline
+
+<a href="https://github.com/Foxems/omarchy-taskline"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-taskline/main/preview.webp" alt="Taskline’s process list and quick system overview, shown with sample data"></a>
+
+**A task manager on the bar.** Click the pulse icon for CPU, memory, disk and network activity. Right-click for the process list. Filter by window title, pause the list or end a stuck task.
+
+Requires **Python 3**. The sampler stops when the panel closes.
+
+```sh
+omarchy plugin install https://github.com/Foxems/omarchy-taskline.git --enable
+```
+
+With Switchboard 0.5.0 or later, click **Tasks** beside **Plugins** or type `> tasks` to open Taskline.
+
+[Explore Taskline](https://github.com/Foxems/omarchy-taskline) · [Find a task](https://github.com/Foxems/omarchy-taskline#find-a-task) · [Reading the numbers](https://github.com/Foxems/omarchy-taskline#reading-the-numbers)
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## Updates and removal
 
 This repository is a catalog. Each plugin lives in its own repository and runs inside the Omarchy shell with your user permissions. Review the source before installing or updating.
 
-| Action | Switchboard | Daybook |
-| --- | --- | --- |
-| Update | `omarchy plugin update foxems.switchboard` | `omarchy plugin update foxems.daybook` |
-| Restore the original | `omarchy plugin disable foxems.switchboard` | `omarchy plugin disable foxems.daybook` |
-| Uninstall | `omarchy plugin remove foxems.switchboard` | `omarchy plugin remove foxems.daybook` |
+| Plugin | Update | Disable | Uninstall |
+| --- | --- | --- | --- |
+| Switchboard | `omarchy plugin update foxems.switchboard` | `omarchy plugin disable foxems.switchboard` | `omarchy plugin remove foxems.switchboard` |
+| Daybook | `omarchy plugin update foxems.daybook` | `omarchy plugin disable foxems.daybook` | `omarchy plugin remove foxems.daybook` |
+| Taskline | `omarchy plugin update foxems.taskline` | `omarchy plugin disable foxems.taskline` | `omarchy plugin remove foxems.taskline` |
 
 Removing a plugin leaves your [Switchboard pins](https://github.com/Foxems/omarchy-switchboard#restore) and [Daybook entries and backups](https://github.com/Foxems/omarchy-daybook#data-and-restore) in place.
 
