@@ -24,7 +24,7 @@
 <use href="#node" x="48" y="229"/><use href="#node" x="212" y="105"/><use href="#node" x="139" y="266"/><use href="#node" x="234" y="137"/>
 <path d="M385 -8H908L816 400H293Z" stroke="#ee5234" stroke-width="8" fill="#211d1f"/>
 <g text-anchor="middle" fill="#f6e8ca">
-<text x="620" y="94" fill="#ee7254" font-family="JetBrainsMono NF,monospace" font-size="18" font-weight="bold" letter-spacing="5">FOXEMS / 01–04</text>
+<text x="620" y="94" fill="#ee7254" font-family="JetBrainsMono NF,monospace" font-size="18" font-weight="bold" letter-spacing="5">FOXEMS / 01–05</text>
 <text x="602" y="213" font-family="Adwaita Sans" font-size="97" font-weight="900" letter-spacing="-4">Omarchy</text>
 <text x="587" y="297" font-family="Adwaita Sans" font-size="47" font-weight="900" letter-spacing="14">PLUGINS</text>
 </g>

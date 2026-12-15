@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard, Daybook, Taskline and Relay">
+  <img src="assets/cover.webp" width="100%" alt="Omarchy Plugins by Foxems — Switchboard, Daybook, Taskline, Relay and Wallpaper Reel">
 </p>
 
 <p align="center">
-  <b>Four plugins for <a href="https://omarchy.org/">Omarchy</a>.</b><br>
-  Launch a project, plan your week, inspect running apps or tune your bar panels.<br>
+  <b>Five plugins for <a href="https://omarchy.org/">Omarchy</a>.</b><br>
+  Launch a project, plan your week, inspect apps, tune your panels or set a live wallpaper.<br>
   Install them separately or use them together.
 </p>
 
@@ -13,6 +13,7 @@
   <a href="#02--daybook">Daybook</a> &nbsp; / &nbsp;
   <a href="#03--taskline">Taskline</a> &nbsp; / &nbsp;
   <a href="#04--relay">Relay</a> &nbsp; / &nbsp;
+  <a href="#05--wallpaper-reel">Wallpaper Reel</a> &nbsp; / &nbsp;
   <a href="#updates-and-removal">Updates and removal</a>
 </p>
 
@@ -90,6 +91,22 @@ Click the **three sliders** to switch any panel back to its original version. Di
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
+## 05 · Wallpaper Reel
+
+<a href="https://github.com/Foxems/omarchy-wallpaper-reel"><img width="100%" src="https://raw.githubusercontent.com/Foxems/omarchy-wallpaper-reel/main/preview.webp" alt="Wallpaper Reel gallery with Blue Hour selected and Afterglow active"></a>
+
+**A different reel on each display.** Preview a clip, adjust its framing or rotate favorites. Steam is optional. Local Workshop discovery supports ordinary media, not interactive projects.
+
+Requires Python 3.12+, Qt Multimedia, FFmpeg and Bubblewrap. Open **Reel** in Switchboard 0.6.2 or run `omarchy-shell foxems.wallpaper-reel open`.
+
+```sh
+omarchy plugin install https://github.com/Foxems/omarchy-wallpaper-reel.git --enable
+```
+
+[Explore Wallpaper Reel](https://github.com/Foxems/omarchy-wallpaper-reel) · [Workshop](https://github.com/Foxems/omarchy-wallpaper-reel#workshop) · [Performance](https://github.com/Foxems/omarchy-wallpaper-reel/blob/main/PERFORMANCE.md)
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## Updates and removal
 
 This repository is a catalog. Each plugin lives in its own repository and runs inside the Omarchy shell with your user permissions. Review the source before installing or updating.
@@ -100,6 +117,7 @@ This repository is a catalog. Each plugin lives in its own repository and runs i
 | Daybook | `omarchy plugin update foxems.daybook` | `omarchy plugin disable foxems.daybook` | `omarchy plugin remove foxems.daybook` |
 | Taskline | `omarchy plugin update foxems.taskline` | `omarchy plugin disable foxems.taskline` | `omarchy plugin remove foxems.taskline` |
 | Relay | `omarchy plugin update foxems.relay` | `omarchy plugin disable foxems.relay` | `omarchy plugin remove foxems.relay` |
+| Wallpaper Reel | `omarchy plugin update foxems.wallpaper-reel` | `omarchy plugin disable foxems.wallpaper-reel` | `omarchy plugin remove foxems.wallpaper-reel` |
 
 Removing a plugin leaves your [Switchboard pins](https://github.com/Foxems/omarchy-switchboard#restore) and [Daybook entries and backups](https://github.com/Foxems/omarchy-daybook#data-and-restore) in place.
 
